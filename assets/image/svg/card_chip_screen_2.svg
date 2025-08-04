@@ -1,0 +1,16 @@
+<svg width="55" height="43" viewBox="0 0 55 43" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-112" y="-111.308" width="279" height="266.308"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(56px);clip-path:url(#bgblur_1_1_864_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="112">
+<g clip-path="url(#clip0_1_864)">
+<rect y="0.692322" width="55" height="42.3077" rx="6.76923" fill="white" fill-opacity="0.35"/>
+<path d="M18.6152 42.9999H16.9229V33.6923H0V31.9999H16.9229V23.538H0V21.8466H16.9229V13.3847H0V11.6923H16.9229V0.692322H18.6152V42.9999Z" fill="white" fill-opacity="0.64"/>
+<path d="M41.4615 -0.576904C41.4615 3.97377 40.7044 7.97568 39.5934 11.6926H53.3082V13.385H39.0592C38.1242 16.1934 37.0142 18.8558 35.9147 21.4934L35.8961 21.5374C35.8533 21.6402 35.811 21.7432 35.7682 21.8459H53.3082V23.5383H35.068C33.9336 26.2969 32.857 29.0659 32.0309 32.0002H53.3082V33.6926H31.5885C30.8941 36.5715 30.4615 39.6288 30.4615 43.0002H28.7692C28.7692 34.7385 31.2641 28.2852 33.8463 22.0637V21.8459H33.9371C34.0641 21.5405 34.189 21.2346 34.316 20.9299L34.3346 20.886C37.0874 14.2825 39.7692 7.82902 39.7692 -0.576904H41.4615Z" fill="white" fill-opacity="0.64"/>
+</g>
+<rect x="0.846154" y="1.53848" width="53.3077" height="40.6154" rx="5.92308" stroke="white" stroke-opacity="0.64" stroke-width="1.69231"/>
+</g>
+<defs>
+<clipPath id="bgblur_1_1_864_clip_path" transform="translate(112 111.308)"><rect y="0.692322" width="55" height="42.3077" rx="6.76923"/>
+</clipPath><clipPath id="clip0_1_864">
+<rect y="0.692322" width="55" height="42.3077" rx="6.76923" fill="white"/>
+</clipPath>
+</defs>
+</svg>
